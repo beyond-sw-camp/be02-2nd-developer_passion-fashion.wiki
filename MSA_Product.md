@@ -1,0 +1,1 @@
+1. gateway로 /msa/product/create 요청하여 모든 user-product-service에 적용되는지 확인
